@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NFL Pro extension · AMP22</title>
+<meta name="description" content="Install the optional AMP22 browser extension for Chrome, Edge or Safari, capture a game's on-field players and charting from NFL Pro, and import it into AMP22 automatically.">
+<link rel="canonical" href="https://amp22.ampcreative.studio/support/nfl-pro-extension/">
+<link rel="icon" href="/assets/icon-512.png">
+<link rel="stylesheet" href="/style.css?v=3">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon-512.png" alt="">AMP22</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="/#cutups">Cut-ups</a>
+      <a href="/#features">Features</a>
+      <a href="/support/" aria-current="page">Support</a>
+      <a href="/privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap narrow">
+    <div class="ext-head">
+      <img src="/assets/extension-icon.png" alt="">
+      <h1>NFL Pro extension</h1>
+    </div>
+    <p class="updated">Optional. For NFL Pro subscribers who want on-field players and charting for games nflverse hasn't published yet.</p>
+
+    <div class="callout"><p><strong>You'll need</strong> an NFL Pro subscription and permission to collect its data. The extension uses your own signed-in session. It doesn't sign in for you, get around access controls, download film or upload anything. Everything else in AMP22 works without it.</p></div>
+
+    <h2>What it does</h2>
+    <p>With one click, the extension collects a whole game's on-field participation and available Next Gen Stats charting (alignment, motion, play action, blitz, pressure, box and personnel groups) and saves it as a CSV. AMP22 watches for that file and imports it while you study, so you can filter by the players on the field and export them with the rest of the play data.</p>
+    <img class="frame" src="/assets/shots/on-field-personnel.jpg" width="1600" height="560" loading="lazy" alt="Both teams' on-field players for a play, listed in position order">
+    <p>When FTN or nflverse already has a value, it wins. The extension only fills gaps, and AMP22 flags any play where the sources disagree so you can review it.</p>
+
+    <h2>1. Download it</h2>
+    <p>Open the <a href="https://github.com/apulianas/AMP22/releases/latest">latest AMP22 release</a> and download <code>AMP22-NFL-Pro-Extension.zip</code> from <strong>Assets</strong>. For Chrome or Edge, unzip it somewhere you'll keep it. The folder you choose must contain <code>manifest.json</code> directly.</p>
+
+    <h2>2. Install it</h2>
+
+    <h3>Chrome</h3>
+    <ol>
+      <li>Go to <code>chrome://extensions</code>.</li>
+      <li>Turn on <strong>Developer mode</strong>, click <strong>Load unpacked</strong> and choose the unzipped folder.</li>
+      <li>Pin <strong>AMP22 NFL Pro Participation</strong> from the Extensions menu in the toolbar.</li>
+    </ol>
+
+    <h3>Edge</h3>
+    <ol>
+      <li>Go to <code>edge://extensions</code>.</li>
+      <li>Turn on <strong>Developer mode</strong>, click <strong>Load unpacked</strong> and choose the unzipped folder.</li>
+      <li>Show <strong>AMP22 NFL Pro Participation</strong> in the toolbar from the Extensions menu.</li>
+    </ol>
+
+    <h3>Safari on Mac</h3>
+    <ol>
+      <li>Turn on Safari &gt; Settings &gt; Advanced &gt; <strong>Show features for web developers</strong>.</li>
+      <li>Open Settings &gt; Developer &gt; <strong>Add Temporary Extension…</strong> and choose the ZIP or the unzipped folder.</li>
+      <li>Turn on <strong>AMP22 NFL Pro Participation</strong> and allow it on NFL Pro.</li>
+    </ol>
+    <p>Safari removes temporary extensions after 24 hours or when it quits, so you'll add it again next time. Chrome and Edge keep it as long as the folder stays where it is.</p>
+
+    <h2>3. Capture a game</h2>
+    <ol>
+      <li>In AMP22, open <strong>Settings</strong> &gt; <strong>Participation CSV folder</strong> and choose your browser's Downloads folder (it's the default). Then open the game you want.</li>
+      <li>In your browser, open that game at <code>pro.nfl.com/film/plays</code> while signed in, and reload the page.</li>
+      <li>Click the extension's toolbar button, then <strong>Capture game &amp; save CSV</strong>. You don't need to visit each play.</li>
+      <li>Keep the tab open until it finishes. Save the file with the name it suggests, in the folder AMP22 is watching.</li>
+    </ol>
+    <p>AMP22 imports it right away, even if it's already open. The sidebar shows how many plays were imported and <strong>Updated automatically</strong>. Then use More filters &gt; Players &gt; <strong>On-field players</strong>, or the NGS filters, to find the snaps you want.</p>
+
+    <h2>If something goes wrong</h2>
+
+    <details>
+      <summary>"Could not establish connection. Receiving end does not exist."</summary>
+      <p>Reload the extension on your browser's extensions page, reload the NFL Pro tab, then open the extension again.</p>
+    </details>
+
+    <details>
+      <summary>The capture stopped with an error.</summary>
+      <p>The extension stops rather than save an incomplete or unreliable file. Click <strong>Save diagnostics</strong> and email me the JSON report. It doesn't contain your login, cookies, player names or file paths.</p>
+    </details>
+
+    <details>
+      <summary>AMP22 didn't pick up the file.</summary>
+      <p>Check that the CSV is in the folder set in AMP22's Settings and still has its original name, <code>nflpro-&lt;season&gt;-&lt;game&gt;.csv</code>. The import shows up when that game is open.</p>
+    </details>
+
+    <details>
+      <summary>I updated AMP22. Do I need a new extension?</summary>
+      <p>Update both together. After replacing the extension's files, click <strong>Reload</strong> on the extensions page and reload the NFL Pro tab. Older captures still import, but recapture a game to get the newer charting fields.</p>
+    </details>
+
+    <h2>Still stuck?</h2>
+    <p>Email <a href="mailto:alec@ampcreative.studio">alec@ampcreative.studio</a> with the browser you use and the diagnostics report if you have one.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; 2026 <a href="https://ampcreative.studio/">AMP Creative Studios</a></span>
+    <nav aria-label="Footer"><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="https://github.com/apulianas/AMP22">GitHub</a><a href="mailto:alec@ampcreative.studio">Contact</a></nav>
+    <p class="disclaimer">AMP22 is an independent app. It isn't made by, endorsed by, or affiliated with the NFL or NFL Pro. Chrome is a trademark of Google LLC; Edge is a trademark of Microsoft Corporation; Safari is a trademark of Apple Inc.</p>
+  </div>
+</footer>
+</body>
+</html>

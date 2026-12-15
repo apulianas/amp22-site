@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · AMP22</title>
+<meta name="description" content="Help with AMP22: installing on Mac and Windows, loading film, fixing play links, Analysis Lab and updates.">
+<link rel="canonical" href="https://amp22.ampcreative.studio/support/">
+<link rel="icon" href="/assets/icon-512.png">
+<link rel="stylesheet" href="/style.css?v=3">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon-512.png" alt="">AMP22</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="/#cutups">Cut-ups</a>
+      <a href="/#features">Features</a>
+      <a href="/support/" aria-current="page">Support</a>
+      <a href="/privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap narrow">
+    <h1>Support</h1>
+    <p class="updated">Can't find an answer here? Email <a href="mailto:alec@ampcreative.studio">alec@ampcreative.studio</a>. I read every message.</p>
+
+    <h2 id="install">Installing</h2>
+    <p>Download AMP22 from the <a href="https://github.com/apulianas/AMP22/releases/latest">latest release on GitHub</a>. Under <strong>Assets</strong>, choose:</p>
+    <table>
+      <thead><tr><th>Your computer</th><th>File</th></tr></thead>
+      <tbody>
+        <tr><td>Mac with Apple silicon (M1 or later)</td><td><code>AMP22-…-arm64.dmg</code></td></tr>
+        <tr><td>Mac with an Intel processor</td><td><code>AMP22-…-x64.dmg</code></td></tr>
+        <tr><td>Windows PC</td><td><code>AMP22.Setup.….exe</code></td></tr>
+      </tbody>
+    </table>
+    <p>Not sure which Mac you have? Choose Apple menu &gt; About This Mac and look for <strong>Chip</strong> (Apple silicon) or <strong>Processor</strong> (Intel).</p>
+
+    <h3>Mac</h3>
+    <ol>
+      <li>Open the DMG and drag <strong>AMP22</strong> into <strong>Applications</strong>. If you're replacing an older copy, quit AMP22 first.</li>
+      <li>Eject the disk image, then open AMP22 from Applications.</li>
+      <li>The first time, macOS asks whether you want to open an app downloaded from the internet. Click <strong>Open</strong>.</li>
+    </ol>
+
+    <h3 id="mac-blocked">If your Mac won't open AMP22</h3>
+    <p>AMP22 comes from GitHub, not the Mac App Store. If your Mac only allows App Store apps, it won't open AMP22. To allow it:</p>
+    <ol>
+      <li>Open <strong>System Settings</strong> &gt; <strong>Privacy &amp; Security</strong>.</li>
+      <li>Scroll to <strong>Security</strong>. Under <strong>Allow applications from</strong>, choose <strong>App Store &amp; Known Developers</strong>. Enter your Mac's password if asked.</li>
+      <li>Open AMP22 from Applications again.</li>
+    </ol>
+    <p>If macOS still says AMP22 can't be opened, go back to <strong>Privacy &amp; Security</strong>, scroll down, and click <strong>Open Anyway</strong> next to the message about AMP22. Then confirm with your password.</p>
+    <div class="callout"><p>Only do this for a copy you downloaded from the official <a href="https://github.com/apulianas/AMP22/releases/latest">AMP22 GitHub release</a>. You don't need to turn off Gatekeeper or allow apps from anywhere. If your Mac is managed by your school or organization and these options are locked, ask your administrator.</p></div>
+
+    <h3 id="smartscreen">Windows</h3>
+    <p>Run the installer and follow its prompts. AMP22 doesn't have a Windows code-signing certificate yet, so Microsoft Defender SmartScreen may say <strong>Windows protected your PC</strong> or <strong>Unknown publisher</strong>.</p>
+    <div class="callout"><p>Only if you downloaded the installer from the official <a href="https://github.com/apulianas/AMP22/releases/latest">AMP22 GitHub release</a>, choose <strong>More info</strong> &gt; <strong>Run anyway</strong>. If that option isn't there, or your organization blocks the install, ask your administrator. Don't turn off SmartScreen or your antivirus.</p></div>
+
+    <h2>Getting started</h2>
+    <ol>
+      <li>Choose <strong>NFL</strong> or <strong>College (FBS + FCS)</strong>, then a season.</li>
+      <li>Search for a team and choose a game.</li>
+      <li>Drop in your All-22 video, or click <strong>Choose film…</strong> in the viewer. AMP22 analyzes it once. You can use Analysis Lab while it works.</li>
+      <li>Click a linked play to watch it.</li>
+    </ol>
+    <p>A welcome checklist walks you through this the first time. Press <kbd>⌘K</kbd> on a Mac or <kbd>Ctrl+K</kbd> on Windows to search games and actions, and <kbd>?</kbd> to see every keyboard shortcut.</p>
+
+    <h2>Common questions</h2>
+
+    <details>
+      <summary>Where do I get All-22 film?</summary>
+      <p>AMP22 doesn't download, sell or include film. Use All-22 film you already have access to. NFL Pro subscribers, for example, can download it. Analysis Lab, filters and stats exports all work without any film.</p>
+    </details>
+
+    <details>
+      <summary>What kind of film file does it need?</summary>
+      <p>An All-22 file where each play shows the sideline angle followed by the end zone angle. Choose <strong>Single file</strong> for a whole game in one video, or <strong>Split offense / defense / ST</strong> if you have separate files. You can load just the files you have.</p>
+    </details>
+
+    <details>
+      <summary>A play shows the wrong clip, or no clip.</summary>
+      <p>This usually happens when a penalty isn't on the film, so later plays are off by one clip. Select the first play with the wrong film and open <strong>Fix alignment</strong> below the video. Step through clips with <kbd>Shift+↓</kbd> and <kbd>Shift+↑</kbd> until the right one shows, then press <kbd>Shift+L</kbd> (<strong>Link clip ↔ play</strong>). The rest of the game re-aligns around your fix.</p>
+      <p>For a play that isn't on the film at all, press <kbd>Shift+X</kbd> (<strong>No film</strong>). Fixes are saved for that game. If AMP22 says many plays have no film, choose <strong>Re-analyze automatically</strong> or <strong>Review unmatched plays</strong>.</p>
+    </details>
+
+    <details>
+      <summary>The two angles are slightly out of sync.</summary>
+      <p>Press <kbd>[</kbd> or <kbd>]</kbd>, or use the <strong>Sync</strong> controls at the right of the playback bar, to shift the end zone angle one frame at a time. The offset is saved for that game.</p>
+    </details>
+
+    <details>
+      <summary>Why do some stats say N/A?</summary>
+      <p>Not every source has every number. Some college games come from NCAA data, which doesn't include EPA or win probability. AMP22 shows those as N/A instead of zero, and <strong>Data quality &amp; sources</strong> explains what's missing and why.</p>
+    </details>
+
+    <details>
+      <summary>Why are personnel or coverage filters missing for this season?</summary>
+      <p>Personnel, coverage and on-field players come from nflverse participation data, which is published after each season ends. FTN charting, like motion and play action, updates during the season. For the current season, NFL Pro subscribers can fill the gap with the <a href="/support/nfl-pro-extension/">browser extension</a>.</p>
+    </details>
+
+    <details>
+      <summary>How does "Ask a question" work, and does it cost anything?</summary>
+      <p>On a supported Mac, it uses Apple Intelligence on your device for free. On Windows, it can use an Ollama model you install yourself. You can also add your own OpenAI or Anthropic API key, which bills your account; AMP22 shows you exactly what it will send and asks first, every time.</p>
+      <p>No model? Choose <strong>Share</strong> &gt; <strong>Copy analysis…</strong> and paste it into a chat app you already use.</p>
+    </details>
+
+    <details>
+      <summary>Where is my work saved?</summary>
+      <p>Settings, film links, fixes, bookmarks, notes and playlists stay on your computer. AMP22 never moves or changes your original video files.</p>
+    </details>
+
+    <details>
+      <summary>How do I update?</summary>
+      <p>AMP22 checks for a new version when it opens and shows what's changed. Choose <strong>Open download page</strong>, quit AMP22, then install the new version the same way you installed the first one. You can also check any time in <strong>Settings</strong> &gt; <strong>Check for updates…</strong>.</p>
+    </details>
+
+    <h2>NFL Pro extension</h2>
+    <p>NFL Pro subscribers can capture a whole game's on-field players and charting, and AMP22 imports it automatically. <a href="/support/nfl-pro-extension/">Read the setup guide</a>.</p>
+
+    <h2>Contact</h2>
+    <p>Email <a href="mailto:alec@ampcreative.studio">alec@ampcreative.studio</a>, or <a href="https://github.com/apulianas/AMP22/issues">open an issue on GitHub</a>. Tell me which game you had open and what you see on screen, and I'll help you sort it out.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; 2026 <a href="https://ampcreative.studio/">AMP Creative Studios</a></span>
+    <nav aria-label="Footer"><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="https://github.com/apulianas/AMP22">GitHub</a><a href="mailto:alec@ampcreative.studio">Contact</a></nav>
+    <p class="disclaimer">AMP22 is an independent app. It isn't made by, endorsed by, or affiliated with the NFL, NFL Pro, the NCAA or any team.</p>
+  </div>
+</footer>
+</body>
+</html>
